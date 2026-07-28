@@ -1,0 +1,227 @@
+{
+  "astro.config.mjs": {
+    "mtime": 1785086193.4147787,
+    "ast_hash": "587a294a5ddda08529949ecb2763e9cd",
+    "semantic_hash": "587a294a5ddda08529949ecb2763e9cd"
+  },
+  "package.json": {
+    "mtime": 1785086188.5347378,
+    "ast_hash": "e1c4c2bce78272957671d370aa70d563",
+    "semantic_hash": "e1c4c2bce78272957671d370aa70d563"
+  },
+  "src/layouts/Layout.astro": {
+    "mtime": 1785092050.6673257,
+    "ast_hash": "7224939882bf5f8f75d08c54a2f0138c",
+    "semantic_hash": "7224939882bf5f8f75d08c54a2f0138c"
+  },
+  "src/pages/index.astro": {
+    "mtime": 1785178837.4162557,
+    "ast_hash": "a1d1d23c3ca40c9739974b92626d08ff",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1784569530.0,
+    "ast_hash": "1d3613ac08bdda17e2b82251613dbc21",
+    "semantic_hash": "1d3613ac08bdda17e2b82251613dbc21"
+  },
+  "AGENTS.md": {
+    "mtime": 1785086293.9922554,
+    "ast_hash": "d1f08c8c021ac8778c1611c2c529d92c",
+    "semantic_hash": "d1f08c8c021ac8778c1611c2c529d92c"
+  },
+  "CLAUDE.md": {
+    "mtime": 1785086293.9922554,
+    "ast_hash": "d1f08c8c021ac8778c1611c2c529d92c",
+    "semantic_hash": "d1f08c8c021ac8778c1611c2c529d92c"
+  },
+  "README.md": {
+    "mtime": 1785092135.7850966,
+    "ast_hash": "b78dd0a23c56719306cd1edb07a17fd7",
+    "semantic_hash": "b78dd0a23c56719306cd1edb07a17fd7"
+  },
+  "public/favicon.svg": {
+    "mtime": 1784569530.0,
+    "ast_hash": "8c13f40658976ea1dfb8ba37a8be0e8d",
+    "semantic_hash": "8c13f40658976ea1dfb8ba37a8be0e8d"
+  },
+  "public/js/i18n.js": {
+    "mtime": 1785089400.2509592,
+    "ast_hash": "13222ad37d031dd9475ddcce8ba8cce5",
+    "semantic_hash": "13222ad37d031dd9475ddcce8ba8cce5"
+  },
+  "public/js/main.js": {
+    "mtime": 1785154268.1832802,
+    "ast_hash": "ec5697b04ffdc1d33568fda2cfb1b0ca",
+    "semantic_hash": ""
+  },
+  "src/components/CTAButton.astro": {
+    "mtime": 1785178779.1114218,
+    "ast_hash": "e57c93feea13666ea00cd7ed8a853764",
+    "semantic_hash": ""
+  },
+  "src/components/Icon.astro": {
+    "mtime": 1785090055.080868,
+    "ast_hash": "5c379cbb3f6e090bd2bd4b06a46cad58",
+    "semantic_hash": "5c379cbb3f6e090bd2bd4b06a46cad58"
+  },
+  "src/components/LanguageSwitcher.astro": {
+    "mtime": 1785089493.8275938,
+    "ast_hash": "81ad6d102baa4bdd1743ea938ec48b58",
+    "semantic_hash": "81ad6d102baa4bdd1743ea938ec48b58"
+  },
+  "src/components/SectionHeading.astro": {
+    "mtime": 1785089519.4245389,
+    "ast_hash": "c9fad8a7201f7c6e2792cc72c65d2304",
+    "semantic_hash": "c9fad8a7201f7c6e2792cc72c65d2304"
+  },
+  "src/data/site.ts": {
+    "mtime": 1785091843.101099,
+    "ast_hash": "0db503b4046680f975aacb4f4c9d3510",
+    "semantic_hash": "0db503b4046680f975aacb4f4c9d3510"
+  },
+  "src/i18n/en.json": {
+    "mtime": 1785137714.857942,
+    "ast_hash": "64bfe9afd4f527153a2d23a4e650a40d",
+    "semantic_hash": ""
+  },
+  "src/i18n/it.json": {
+    "mtime": 1785137705.946031,
+    "ast_hash": "4653362b241e1468f53bb2ed56a9d8f7",
+    "semantic_hash": ""
+  },
+  "src/i18n/translations.ts": {
+    "mtime": 1785089372.802939,
+    "ast_hash": "6b6c4d602297e0f39fac4ef791361d60",
+    "semantic_hash": "6b6c4d602297e0f39fac4ef791361d60"
+  },
+  "src/layouts/LegalPage.astro": {
+    "mtime": 1785089833.3473256,
+    "ast_hash": "dffb0ca7ee5dfbfdc742865c34286ae3",
+    "semantic_hash": "dffb0ca7ee5dfbfdc742865c34286ae3"
+  },
+  "src/pages/404.astro": {
+    "mtime": 1785089862.6893635,
+    "ast_hash": "36bc4ea782930fc9d28e24e35151bfe8",
+    "semantic_hash": "36bc4ea782930fc9d28e24e35151bfe8"
+  },
+  "src/pages/cookie-policy.astro": {
+    "mtime": 1785089849.1283643,
+    "ast_hash": "09fbceb0cfb2aae7b3396b5c29796055",
+    "semantic_hash": "09fbceb0cfb2aae7b3396b5c29796055"
+  },
+  "src/pages/privacy.astro": {
+    "mtime": 1785089844.3425088,
+    "ast_hash": "25cd9d61c1e074fe350d8a364efed652",
+    "semantic_hash": "25cd9d61c1e074fe350d8a364efed652"
+  },
+  "src/pages/terms.astro": {
+    "mtime": 1785089855.5996509,
+    "ast_hash": "c67950af3cd88fcfe43521260de49e5c",
+    "semantic_hash": "c67950af3cd88fcfe43521260de49e5c"
+  },
+  "src/sections/About.astro": {
+    "mtime": 1785091996.7981815,
+    "ast_hash": "bfbad937180697fc15385d08115992ff",
+    "semantic_hash": "bfbad937180697fc15385d08115992ff"
+  },
+  "src/sections/Contact.astro": {
+    "mtime": 1785137802.616832,
+    "ast_hash": "376b117cf8d11c095e439e91fed37359",
+    "semantic_hash": ""
+  },
+  "src/sections/CookieConsent.astro": {
+    "mtime": 1785089752.8997245,
+    "ast_hash": "e4a4e9568d310aa447b42ca2db5a7a11",
+    "semantic_hash": "e4a4e9568d310aa447b42ca2db5a7a11"
+  },
+  "src/sections/Footer.astro": {
+    "mtime": 1785154249.928559,
+    "ast_hash": "7ab004c37f20fe0940eb37ecdbf6b7da",
+    "semantic_hash": ""
+  },
+  "src/sections/Gallery.astro": {
+    "mtime": 1785092019.5063403,
+    "ast_hash": "6aecf385e7dd1da1a3ae396deb5abc90",
+    "semantic_hash": "6aecf385e7dd1da1a3ae396deb5abc90"
+  },
+  "src/sections/Header.astro": {
+    "mtime": 1785154239.5663064,
+    "ast_hash": "b02385987c131436678fd2001ac1b4d8",
+    "semantic_hash": ""
+  },
+  "src/sections/Hero.astro": {
+    "mtime": 1785178505.5240104,
+    "ast_hash": "699ac489f1c5dd329ef747848cef2a2b",
+    "semantic_hash": ""
+  },
+  "src/sections/Newsletter.astro": {
+    "mtime": 1785137156.465205,
+    "ast_hash": "247932ad12d360def224bf09c83080d1",
+    "semantic_hash": ""
+  },
+  "src/sections/ServiceBlock.astro": {
+    "mtime": 1785179076.2824945,
+    "ast_hash": "35532b6aee4eb6c29704a53fa6a0722a",
+    "semantic_hash": ""
+  },
+  "src/sections/ServicesOverview.astro": {
+    "mtime": 1785178789.377438,
+    "ast_hash": "ab79cb83a08a7fe386de2baaaca94d37",
+    "semantic_hash": ""
+  },
+  "src/sections/Testimonials.astro": {
+    "mtime": 1785089814.0722778,
+    "ast_hash": "ddc33ba8bdee89f81393dfc81006afa4",
+    "semantic_hash": "ddc33ba8bdee89f81393dfc81006afa4"
+  },
+  "prompt.md": {
+    "mtime": 1785088840.6016638,
+    "ast_hash": "bd46a77f74a75da71b8f26b04b0a7226",
+    "semantic_hash": "bd46a77f74a75da71b8f26b04b0a7226"
+  },
+  "public/robots.txt": {
+    "mtime": 1785089879.6804395,
+    "ast_hash": "4555d348dde506e80b023cdbb9106395",
+    "semantic_hash": "4555d348dde506e80b023cdbb9106395"
+  },
+  "src/assets/logo.png": {
+    "mtime": 1785088161.6422477,
+    "ast_hash": "2821fa59a72a6db3d6d8e10ab377434c",
+    "semantic_hash": "2821fa59a72a6db3d6d8e10ab377434c"
+  },
+  "src/data/images.ts": {
+    "mtime": 1785184453.6038914,
+    "ast_hash": "52504be2aeb593103ea4f70098ca12bd",
+    "semantic_hash": ""
+  },
+  "src/assets/about.jpeg": {
+    "mtime": 1785183466.8060102,
+    "ast_hash": "1d93ef3b5f11e559634bf7b608d8571c",
+    "semantic_hash": ""
+  },
+  "src/assets/gallery2.jpeg": {
+    "mtime": 1785183466.767961,
+    "ast_hash": "431d0f8fcc362555911cfa328f500244",
+    "semantic_hash": ""
+  },
+  "src/assets/hero.jpeg": {
+    "mtime": 1785183864.5299299,
+    "ast_hash": "23005625fc7af59eb59c69bcb2e3fc82",
+    "semantic_hash": ""
+  },
+  "src/assets/irrigazione.webp": {
+    "mtime": 1785184183.2651618,
+    "ast_hash": "06d88d9fdda0383b984c87448618ce59",
+    "semantic_hash": ""
+  },
+  "src/assets/piscine.jpeg": {
+    "mtime": 1785183466.8482902,
+    "ast_hash": "7874d24640adfa38998c44e8f9669dbd",
+    "semantic_hash": ""
+  },
+  "src/assets/prati.jpg": {
+    "mtime": 1785184183.3241615,
+    "ast_hash": "1dfa890ad9fc294a02d03d7e6eb7b042",
+    "semantic_hash": ""
+  }
+}
